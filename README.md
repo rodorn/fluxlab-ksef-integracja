@@ -4,6 +4,13 @@ Klient i zestaw narzedzi do integracji z polskim Krajowym Systemem e-Faktur (KSe
 Obsluguje API v2 oraz budowanie faktur w schemacie FA(3). Repo dziala od razu w trybie
 DEMO, bez konta w KSeF, dzieki wbudowanym przykladowym danym.
 
+## Bez instalacji
+
+Dwa darmowe narzędzia w przeglądarce, bez rejestracji, zbudowane na tej samej wiedzy o KSeF:
+
+- [Sprawdzenie numeru KSeF](https://fluxlab.pl/numer-ksef): suma kontrolna CRC-8, NIP sprzedawcy i data przyjęcia, także dla listy numerów z tytułów przelewów (od 2027 numer KSeF trafia do przelewu).
+- [KSeF od 1 stycznia 2027](https://fluxlab.pl/ksef-2027): lista zmian po końcu przepisów przejściowych, do odhaczenia, z gotową wiadomością dla klientów biura rachunkowego.
+
 ## Co to jest
 
 - `src/ksef_client.py`, klient KSeF API v2: uwierzytelnianie tokenem, sesja
