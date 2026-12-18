@@ -9,6 +9,7 @@ DEMO, bez konta w KSeF, dzieki wbudowanym przykladowym danym.
 Dwa darmowe narzędzia w przeglądarce, bez rejestracji, zbudowane na tej samej wiedzy o KSeF:
 
 - [Sprawdzenie numeru KSeF](https://fluxlab.pl/numer-ksef): suma kontrolna CRC-8, NIP sprzedawcy i data przyjęcia, także dla listy numerów z tytułów przelewów (od 2027 numer KSeF trafia do przelewu).
+- [Integracja KSeF dla firm](https://fluxlab.pl/ksef-integracja): wdrożenie i integracja z KSeF.
 - [KSeF od 1 stycznia 2027](https://fluxlab.pl/ksef-2027): lista zmian po końcu przepisów przejściowych, do odhaczenia, z gotową wiadomością dla klientów biura rachunkowego.
 
 ## Co to jest
