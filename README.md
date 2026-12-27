@@ -50,7 +50,7 @@ from src.fa3_builder import Faktura, Podmiot, Pozycja, build_xml
 f = Faktura(
     numer="FV/2026/09/001",
     data_wystawienia=date(2026, 9, 15),
-    sprzedawca=Podmiot(nip="7831827728", nazwa="FluxLab Pawel Iwanek"),
+    sprzedawca=Podmiot(nip="7123336008", nazwa="FluxLab Pawel Iwanek"),
     nabywca=Podmiot(nip="5252248481", nazwa="Klient Sp. z o.o."),
     pozycje=[
         Pozycja(nazwa="Wdrozenie KSeF", ilosc=Decimal("1"),

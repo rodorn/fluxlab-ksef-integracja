@@ -19,7 +19,7 @@ def przyklad_faktura() -> Faktura:
         numer="FV/2026/09/001",
         data_wystawienia=date(2026, 9, 15),
         miejsce_wystawienia="Grodzisk Mazowiecki",
-        sprzedawca=Podmiot(nip="7831827728", nazwa="FluxLab Paweł Iwanek"),
+        sprzedawca=Podmiot(nip="7123336008", nazwa="FluxLab Paweł Iwanek"),
         nabywca=Podmiot(nip="5252248481", nazwa="Klient Sp. z o.o."),
         pozycje=[
             Pozycja(
@@ -39,7 +39,7 @@ def przyklad_faktura() -> Faktura:
 
 
 def test_validate_nip():
-    assert validate_nip("7831827728")
+    assert validate_nip("7123336008")
     assert validate_nip("525-224-84-81")
     assert not validate_nip("1234567890")
     assert not validate_nip("123")
@@ -71,7 +71,7 @@ def test_build_xml_struktura():
     assert xml.startswith("<?xml")
     assert "FA (3)" in xml
     assert "FV/2026/09/001" in xml
-    assert "7831827728" in xml
+    assert "7123336008" in xml
     assert "<P_15>7380.00</P_15>" in xml
     assert xml.count("<FaWiersz>") == 2
 
@@ -81,7 +81,7 @@ def test_build_xml_roundtrip_parse():
     xml = build_xml(f)
     dane = parse_xml(xml)
     assert dane["numer"] == "FV/2026/09/001"
-    assert dane["sprzedawca_nip"] == "7831827728"
+    assert dane["sprzedawca_nip"] == "7123336008"
     assert dane["nabywca_nazwa"] == "Klient Sp. z o.o."
     assert dane["brutto"] == "7380.00"
 

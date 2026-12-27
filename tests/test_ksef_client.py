@@ -38,7 +38,7 @@ def test_demo_pelny_przeplyw():
     f = Faktura(
         numer="FV/1",
         data_wystawienia=date(2026, 9, 15),
-        sprzedawca=Podmiot(nip="7831827728", nazwa="FluxLab"),
+        sprzedawca=Podmiot(nip="7123336008", nazwa="FluxLab"),
         nabywca=Podmiot(nip="5252248481", nazwa="Klient"),
         pozycje=[
             Pozycja(
